@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SURETRIP — World Cup 2026 Reservations.</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    body {
+      background: #000;
+      /* World cup hero image as background overlay */
+      background-image: radial-gradient(circle at 50% 0%, rgba(20, 20, 20, 0.9) 0%, #000 70%), url('assets/img/hero_scene.png');
+      background-size: cover;
+      background-position: center top;
+      background-attachment: fixed;
+    }
+    .wc-hero { padding: 160px 8vw 60px; text-align: center; }
+    .wc-badge {
+      display: inline-block; padding: 6px 16px;
+      border: 1px solid var(--accent-gold); border-radius: 30px;
+      font-size: 12px; font-weight: 600; color: var(--accent-gold);
+      margin-bottom: 30px; backdrop-filter: blur(10px); text-transform: uppercase; letter-spacing: 1px;
+    }
+    .wc-hero h1 { font-size: clamp(40px, 6vw, 80px); font-weight: 800; letter-spacing: -2px; margin-bottom: 24px; }
+    .wc-hero p { font-size: 20px; color: #ccc; max-width: 650px; margin: 0 auto; line-height: 1.6; }
+
+    /* FORMS & VENUES */
+    .wc-content { display: grid; grid-template-columns: 1.5fr 1fr; gap: 60px; padding: 40px 8vw 120px; align-items: start; }
+    .venues-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
+    .venue-card {
+      background: var(--glass-bg); backdrop-filter: blur(20px); border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md); padding: 24px; display: flex; gap: 24px; align-items: center; transition: all 0.3s;
+    }
+    .venue-card:hover { border-color: var(--accent-gold); transform: translateX(10px); box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+    .venue-img { width: 120px; height: 80px; border-radius: 8px; object-fit: cover; }
+    .v-details h4 { font-size: 20px; margin-bottom: 4px; }
+    .v-details p { font-size: 13px; color: var(--text-secondary); margin-bottom: 8px; }
+    .v-match { font-size: 11px; color: var(--accent-gold); text-transform: uppercase; letter-spacing: 1px; font-weight: 600; }
+
+    /* WAITLIST FORM */
+    .waitlist-card {
+      background: var(--bg-surface-elevated); backdrop-filter: blur(30px);
+      border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); padding: 40px; position: sticky; top: 120px;
+    }
+    .waitlist-card h3 { font-size: 28px; margin-bottom: 12px; }
+    .waitlist-card p { font-size: 14px; color: var(--text-secondary); margin-bottom: 30px; line-height: 1.6; }
+    .form-group { margin-bottom: 20px; }
+    .form-group label { display: block; font-size: 12px; color: var(--text-secondary); margin-bottom: 8px; text-transform: uppercase; letter-spacing: 1px; }
+    .form-group input, .form-group select {
+      width: 100%; padding: 16px; background: rgba(0,0,0,0.5); border: 1px solid var(--border-subtle);
+      color: #fff; border-radius: var(--radius-sm); font-family: var(--sans); font-size: 14px; outline: none; transition: border 0.3s;
+    }
+    .form-group input:focus, .form-group select:focus { border-color: var(--accent-gold); }
+    .btn-submit {
+      width: 100%; padding: 18px; background: var(--accent-gold); color: #000; border: none;
+      border-radius: var(--radius-sm); font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; cursor: pointer; transition: all 0.3s; margin-top: 10px;
+    }
+    .btn-submit:hover { background: #e6be4b; transform: translateY(-2px); box-shadow: 0 10px 20px rgba(212, 175, 55, 0.3); }
+
+    /* SCROLL ANIMATION */
+    . { opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease-out, transform 0.8s ease-out; }
+    ..visible { opacity: 1; transform: translateY(0); }
+
+    @media (max-width: 960px) {
+      .wc-content { grid-template-columns: 1fr; }
+      
+      .venue-img { width: 100%; height: 160px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <a href="index.html" class="logo">SURETRIP</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Experiences</a></li>
+      <li><a href="worldcup.html" class="active">World Cup 2026</a></li>
+      <li><a href="about.html">Our Vision</a></li>
+    </ul>
+    <a href="worldcup.html" class="nav-btn" style="background: var(--accent-gold); color: #000;">Join Waitlist</a>
+  </nav>
+
+  <section class="wc-hero">
+    <div class="wc-badge">USA · Canada · Mexico</div>
+    <h1>The World's Greatest Stage.</h1>
+    <p>Prepare for the 2026 FIFA World Cup. Guarantee your luxury suite, premium flights, and Category 1 tickets for the biggest spectacle in sports history.</p>
+  </section>
+
+  <section class="wc-content">
+    <div class="venues ">
+      <h2 style="font-size: 24px; margin-bottom: 24px; border-bottom: 1px solid var(--border-subtle); padding-bottom: 12px;">Featured Venues</h2>
+      <div class="venues-grid">
+        
+        <div class="venue-card">
+          
+          <div class="v-details">
+            <h4>MetLife Stadium</h4>
+            <p>New York / New Jersey, USA</p>
+            <div class="v-match">Hosting: The World Cup Final</div>
+          </div>
+        </div>
+
+        <div class="venue-card">
+          
+          <div class="v-details">
+            <h4>AT&T Stadium</h4>
+            <p>Dallas, Texas, USA</p>
+            <div class="v-match">Hosting: Semi-Finals & Groups</div>
+          </div>
+        </div>
+
+        <div class="venue-card">
+          
+          <div class="v-details">
+            <h4>Estadio Azteca</h4>
+            <p>Mexico City, Mexico</p>
+            <div class="v-match">Hosting: The Opening Match</div>
+          </div>
+        </div>
+
+        <div class="venue-card">
+          
+          <div class="v-details">
+            <h4>Hard Rock Stadium</h4>
+            <p>Miami, Florida, USA</p>
+            <div class="v-match">Hosting: Quarter-Finals</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="waitlist " style="transition-delay: 0.2s;">
+      <div class="waitlist-card">
+        <h3>Join the Waitlist</h3>
+        <p>Availability for VIP and Category 1 World Cup packages is extremely limited. Secure priority access to our luxury packages.</p>
+        <form onsubmit="event.preventDefault(); alert('Welcome to SURETRIP! Your spot on the waitlist is secured.');">
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" placeholder="John Doe" required>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="john@example.com" required>
+          </div>
+          <div class="form-group">
+            <label>Preferred Host City / Match</label>
+            <select required>
+              <option value="" disabled selected>Select an option...</option>
+              <option value="ny">The Final (New York/New Jersey)</option>
+              <option value="dallas">Semi-Finals (Dallas/Atlanta)</option>
+              <option value="mexico">Opening Match (Mexico City)</option>
+              <option value="miami">Quarter-Finals (Miami/LA)</option>
+              <option value="any">Any Available Premium Match</option>
+            </select>
+          </div>
+          <button type="submit" class="btn-submit">Secure Priority Access</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-logo">SURETRIP</div>
+    <div class="footer-copy">© 2026 SURETRIP. Crafted with precision in Nigeria & Europe.</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

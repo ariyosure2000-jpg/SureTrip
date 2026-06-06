@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SURETRIP — Booking Portal.</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">SURETRIP</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Experiences</a></li>
+      <li><a href="packages.html">Packages</a></li>
+      <li><a href="book.html" class="active">Booking Portal</a></li>
+      <li><a href="worldcup.html">World Cup 2026</a></li>
+      <li><a href="about.html">Our Vision</a></li>
+    </ul>
+    <a href="book.html" class="nav-btn" style="background: var(--accent-gold); color: #000;">Book Now</a>
+  </nav>
+
+  <div class="booking-portal ">
+    
+    <!-- Sidebar Timeline -->
+    <div class="booking-sidebar">
+      <h3 style="font-size:24px; margin-bottom: 40px;">Your Itinerary</h3>
+      
+      <div class="step-indicator active" data-step="0">
+        <div class="step-num">1</div>
+        <div class="step-title">The Match</div>
+      </div>
+      <div class="step-indicator" data-step="1">
+        <div class="step-num">2</div>
+        <div class="step-title">The Hotel</div>
+      </div>
+      <div class="step-indicator" data-step="2">
+        <div class="step-num">3</div>
+        <div class="step-title">The Transit</div>
+      </div>
+      <div class="step-indicator" data-step="3">
+        <div class="step-num">4</div>
+        <div class="step-title">The Flight</div>
+      </div>
+    </div>
+
+    <!-- Step Content Container -->
+    <div class="booking-content-area">
+      
+      <!-- Step 1: Match -->
+      <div class="booking-step-content active" id="step-1">
+        <h2 class="b-title">Select Your Fixture & Seat</h2>
+        <p class="b-desc">Choose the match you wish to attend and the level of exclusivity you desire in the stadium.</p>
+        
+        <h4 style="margin-bottom:12px; color:var(--accent-gold);">Available Fixtures</h4>
+        <div class="options-grid">
+          <div class="option-card selected">
+            <h5>Real Madrid vs Bayern</h5>
+            <p>Santiago Bernabéu, Madrid</p>
+          </div>
+          <div class="option-card">
+            <h5>AC Milan vs Juventus</h5>
+            <p>San Siro, Milan</p>
+          </div>
+        </div>
+
+        <h4 style="margin-bottom:12px; color:var(--accent-gold);">Seat Category</h4>
+        <div class="options-grid">
+          <div class="option-card selected">
+            <h5>VIP Box Suite</h5>
+            <p>Private catering, legendary views.</p>
+          </div>
+          <div class="option-card">
+            <h5>Category 1 Premium</h5>
+            <p>Lower tier, center pitch.</p>
+          </div>
+        </div>
+
+        <div class="btn-group" style="justify-content: flex-end;">
+          <button class="btn-primary btn-next">Next Step →</button>
+        </div>
+      </div>
+
+      <!-- Step 2: Hotel -->
+      <div class="booking-step-content" id="step-2">
+        <h2 class="b-title">Select Your Residence</h2>
+        <p class="b-desc">Choose your 5-star accommodation for the duration of your trip.</p>
+        
+        <div class="options-grid">
+          <div class="option-card selected">
+            <h5>Presidential Suite</h5>
+            <p>The ultimate luxury with panoramic city views.</p>
+          </div>
+          <div class="option-card">
+            <h5>Executive Room</h5>
+            <p>Spacious, refined, and centrally located.</p>
+          </div>
+        </div>
+
+        <div class="btn-group">
+          <button class="btn-secondary btn-prev">← Previous</button>
+          <button class="btn-primary btn-next">Next Step →</button>
+        </div>
+      </div>
+
+      <!-- Step 3: Ride -->
+      <div class="booking-step-content" id="step-3">
+        <h2 class="b-title">Select Your Ground Transit</h2>
+        <p class="b-desc">How would you like to travel between the airport, hotel, and stadium?</p>
+        
+        <div class="options-grid">
+          <div class="option-card selected">
+            <h5>Mercedes S-Class Chauffeur</h5>
+            <p>Dedicated driver for the entire weekend.</p>
+          </div>
+          <div class="option-card">
+            <h5>Helicopter Transfer</h5>
+            <p>Airport to city center in minutes.</p>
+          </div>
+        </div>
+
+        <div class="btn-group">
+          <button class="btn-secondary btn-prev">← Previous</button>
+          <button class="btn-primary btn-next">Next Step →</button>
+        </div>
+      </div>
+
+      <!-- Step 4: Flight -->
+      <div class="booking-step-content" id="step-4">
+        <h2 class="b-title">Select Your Aviation Class</h2>
+        <p class="b-desc">Your journey begins from Nigeria. How will you fly?</p>
+        
+        <div class="options-grid">
+          <div class="option-card selected">
+            <h5>Private Jet Charter</h5>
+            <p>Ultimate privacy, bespoke schedule from Lagos/Abuja.</p>
+          </div>
+          <div class="option-card">
+            <h5>First Class Commercial</h5>
+            <p>Emirates or Qatar Airways premium cabins.</p>
+          </div>
+        </div>
+
+        <div class="btn-group">
+          <button class="btn-secondary btn-prev">← Previous</button>
+          <button class="btn-primary btn-next" style="background:var(--accent-gold); color:#000;">Confirm Booking</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-logo">SURETRIP</div>
+    <div class="footer-copy">© 2026 SURETRIP. Crafted with precision in Nigeria & Europe.</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SURETRIP — Our Vision & Story.</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .about-hero {
+      padding: 180px 8vw 100px;
+      text-align: center;
+      background: radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.15) 0%, transparent 70%);
+    }
+    .about-hero h1 {
+      font-size: clamp(40px, 6vw, 72px);
+      font-weight: 800;
+      letter-spacing: -2px;
+      margin-bottom: 24px;
+    }
+    .about-hero p {
+      font-size: 20px;
+      color: var(--text-secondary);
+      max-width: 700px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    .story-section {
+      padding: 80px 8vw 120px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+    .story-text h2 {
+      font-size: 40px;
+      margin-bottom: 24px;
+      letter-spacing: -1px;
+    }
+    .story-text p {
+      font-size: 16px;
+      color: var(--text-secondary);
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+    .story-img {
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-subtle);
+      overflow: hidden;
+      box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+    }
+    .story-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: grayscale(20%) contrast(1.1);
+      transition: transform 1.5s ease;
+    }
+    .story-img:hover img {
+      transform: scale(1.05);
+    }
+    
+    .mission-cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+      padding: 0 8vw 120px;
+    }
+    .m-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      padding: 40px;
+      border-radius: var(--radius-md);
+      transition: transform 0.4s;
+    }
+    .m-card:hover {
+      transform: translateY(-8px);
+      border-color: rgba(212, 175, 55, 0.4);
+    }
+    .m-card h4 {
+      font-size: 20px;
+      margin-bottom: 12px;
+      color: var(--accent-gold);
+    }
+    .m-card p {
+      font-size: 15px;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    /* SCROLL ANIMATION */
+    . { opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease-out, transform 0.8s ease-out; }
+    ..visible { opacity: 1; transform: translateY(0); }
+
+    @media (max-width: 768px) {
+      .story-section { grid-template-columns: 1fr; }
+      .mission-cards { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <a href="index.html" class="logo">SURETRIP</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Experiences</a></li>
+      <li><a href="worldcup.html">World Cup 2026</a></li>
+      <li><a href="about.html" class="active">Our Vision</a></li>
+    </ul>
+    <a href="worldcup.html" class="nav-btn" style="background: var(--accent-gold); color: #000;">Join Waitlist</a>
+  </nav>
+
+  <section class="about-hero ">
+    <h1>Nigeria to the World.</h1>
+    <p>Bridging the gap between young African football lovers and the cathedrals of European football.</p>
+  </section>
+
+  <section class="story-section">
+    <div class="story-img ">
+      <!-- High quality Unsplash image of passionate football fans -->
+      <img src="https://images.unsplash.com/photo-1518605368461-1ee7e283b9c7?q=80&w=1200&auto=format&fit=crop" alt="Football fans">
+    </div>
+    <div class="story-text " style="transition-delay: 0.2s;">
+      <h2>The SURETRIP Origin</h2>
+      <p>For millions of young football lovers in Nigeria, watching their favorite players grace the pitches of the Bernabéu, Old Trafford, or San Siro remains a distant, seemingly impossible dream. It’s a dream hindered not by a lack of passion, but by insurmountable walls: complex visa issues, exorbitant pricing structures, and a sheer lack of organized infrastructure willing to solve the problem.</p>
+      <p><strong>SURETRIP was born to shatter those walls.</strong></p>
+      <p>We realized that no organization was ready to take on the logistical nightmare of bringing passionate African fans to the global stage. So we built it ourselves. We navigate the visa bureaucracy, curate luxury 5-star experiences, and secure the tickets, so you only have to focus on one thing: creating memories that will last a lifetime.</p>
+    </div>
+  </section>
+
+  <div class="mission-cards">
+    <div class="m-card ">
+      <h4>Visa & Logistics</h4>
+      <p>We leverage deep diplomatic and travel connections to drastically simplify the visa acquisition process for our clients traveling from Nigeria to Europe and North America.</p>
+    </div>
+    <div class="m-card " style="transition-delay: 0.2s;">
+      <h4>Transparent Pricing</h4>
+      <p>No hidden fees. No exploited passions. We bundle premium flights, 5-star hotels, and VIP match tickets into one seamless, luxurious, and completely transparent package.</p>
+    </div>
+    <div class="m-card " style="transition-delay: 0.4s;">
+      <h4>Lifelong Memories</h4>
+      <p>From the moment you step onto a premium jet to the final whistle at the stadium, we architect an unparalleled emotional journey for the true football faithful.</p>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-logo">SURETRIP</div>
+    <div class="footer-copy">© 2026 SURETRIP. Crafted with precision in Nigeria & Europe.</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
